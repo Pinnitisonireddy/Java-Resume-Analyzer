@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Analysis Results</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f4f8;
+            padding: 30px;
+        }
+
+        .container {
+            background: white;
+            max-width: 800px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        h1 {
+            color: #263b65;
+            text-align: center;
+        }
+
+        .result {
+            white-space: pre-wrap;
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            color: #263b65;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Resume Analysis Results</h1>
+
+    <div class="result" th:text="${result}"></div>
+
+    <a href="/">Analyze Another Resume</a>
+
+</div>
+
+</body>
+</html>
+

@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Analyzer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f4f8;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .container {
+            background: white;
+            max-width: 600px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        h1 {
+            color: #263b65;
+        }
+
+        input, textarea, button {
+            margin: 12px;
+            padding: 12px;
+            width: 85%;
+        }
+
+        button {
+            background: #263b65;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>AI Resume Analyzer</h1>
+    <p>Upload your resume and job description to analyze your profile.</p>
+
+    <form action="/analyze" method="post" enctype="multipart/form-data">
+
+        <h3>Upload Resume (PDF)</h3>
+        <input type="file" name="resume" accept=".pdf" required>
+
+        <h3>Job Description</h3>
+        <textarea name="jobDescription" rows="6"
+            placeholder="Paste job description here"></textarea>
+
+        <h3>Or Upload Job Description PDF</h3>
+        <input type="file" name="jdFile" accept=".pdf">
+
+        <br>
+        <button type="submit">Analyze Resume</button>
+
+    </form>
+</div>
+
+</body>
+</html>
